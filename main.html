@@ -1,16 +1,74 @@
 <!DOCTYPE html>
-
-<html>
-
+<html lang="en">
 <head>
-	<link rel="stylesheet" href="styles.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minhaj's Accessible Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-	<!-- the entire body must be written by student -->
-    <script type="text/javascript" src="./script.js">
-</script>
+
+    <!-- Navigation -->
+    <nav role="navigation" aria-label="Main navigation">
+        <h1>Minhaj's Portfolio</h1>
+
+        <ul role="list">
+            <li role="listitem"><a href="#home">Home</a></li>
+            <li role="listitem"><a href="#about">About</a></li>
+            <li role="listitem"><a href="#skills">Skills</a></li>
+            <li role="listitem"><a href="#projects">Projects</a></li>
+            <li role="listitem"><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <main id="home" role="main">
+
+        <section id="about">
+            <h1 role="heading" aria-level="1">
+                Hi, I'm Minhaj!
+            </h1>
+
+            <p>
+                I am a Full Stack Developer passionate about
+                creating accessible and user-friendly websites.
+            </p>
+
+            <img
+                src="https://images.unsplash.com/photo-1498050108023-c5249f4df085"
+                alt="Laptop displaying programming code on a desk"
+            >
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills">
+
+            <h2>My Skills</h2>
+
+            <ul role="list">
+                <li role="listitem">HTML</li>
+                <li role="listitem">CSS</li>
+                <li role="listitem">JavaScript</li>
+                <li role="listitem">React</li>
+                <li role="listitem">Node.js</li>
+            </ul>
+
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects">
+            <h2>My Projects</h2>
+            <p>Building responsive and accessible web applications.</p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer role="contentinfo" id="contact">
+        <p>© 2026 Minhaj. All rights reserved.</p>
+        <p>Contact: minhaj@example.com</p>
+    </footer>
 
 </body>
-
 </html>
